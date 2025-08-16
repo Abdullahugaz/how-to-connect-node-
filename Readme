@@ -1,0 +1,9 @@
+npm init -y
+
+
+npm install express mysql2 sequelize cors
+
+
+npm install dotenv bcrypt jsonwebtoken cors
+
+
